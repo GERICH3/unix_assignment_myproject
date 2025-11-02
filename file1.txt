@@ -7,3 +7,4 @@ UNSTAGED demo
 A: master change 1
 F: feature-y line 1
 A1 master change
+F1 feature-y line
