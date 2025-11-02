@@ -5,3 +5,4 @@ A: master change 1
 UNSTAGED demo
 UNSTAGED demo
 A: master change 1
+F: feature-y line 1
